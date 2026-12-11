@@ -1,0 +1,42 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Petit+Formal+Script&display=swap');
+
+body{
+    background-color: rgb(211, 158, 93);
+}
+.card{
+    background-color: antiquewhite;
+    max-width: 400px;
+    margin-inline: auto;
+    padding: 18px;
+    border-radius: 17px;
+    box-shadow: 5px 5px 5px 10px;
+}
+
+
+img {
+    width: 100%;
+}
+
+h2{
+    font-family: "Petit Formal Script", cursive;
+    color: rgba(36, 121, 124, 0.795);
+}
+
+ul li a{
+
+    color: rgba(194, 194, 160, 0.959);
+    text-decoration: none;
+}
+
+.image{
+    display: none;
+    width: 300px;
+    height: auto;
+    opacity: 0;
+}
+
+#busqueda:hover > .image{
+    display: block;
+    opacity: 1;
+}
